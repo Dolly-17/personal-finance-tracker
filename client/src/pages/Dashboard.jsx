@@ -19,10 +19,14 @@ const Dashboard = () => {
               <Activity size={24} />
             </div>
             <div>
-              <h1 className="text-lg font-bold text-white tracking-tight">
-                Welcome, <span className="text-indigo-400">{user?.name}</span>
-              </h1>
-              <p className="text-xs text-zinc-400">Financial Overview & Portfolio Activity</p>
+              <div className="flex items-center gap-2">
+                <span className="text-xs font-bold tracking-wider text-indigo-400 uppercase">FinFlow</span>
+                <span className="text-zinc-600 text-xs">•</span>
+                <h1 className="text-sm font-semibold text-white">
+                  Welcome, {user?.name} 👋
+                </h1>
+              </div>
+              <p className="text-xs text-zinc-400 mt-0.5">Financial Overview & Portfolio Activity</p>
             </div>
           </div>
 
